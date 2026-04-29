@@ -1,4 +1,4 @@
-This repository contains the **first version** of my EMSD database **CRUD** (Create, Read, Update, Delete) website.
+This repository contains the **first version** of my EMSD internship website for **CRUD** (Create, Read, Update, Delete) database.
 
 It was my **first real attempt** at building a database-backed web app, and it currently **does not work** as intended. I’m keeping it here as a learning milestone and a reference point to compare against later versions.
 
