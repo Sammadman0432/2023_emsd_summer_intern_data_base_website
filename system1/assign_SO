@@ -1,0 +1,18 @@
+<?php
+$pdo = require_once "config.php";
+$caseid=$_POST['caseid'];
+$SO=$_post["SO"];
+$username=$_POST["username"];
+$time=$_SERVER['REQUEST_TIME_FLOAT'];
+$status='assign'
+$sql = "UPDATE `case`
+        SET `SO` = :SO, `DCLO` = :username
+        WHERE `caseid` = :caseid";
+
+$statement = $pdo->prepare($sql);
+$statement->bindParam(':SO',$SO);
+$statement->bindParam(':username',$username);
+$statement->bindParam(':caseid',$caseid,PDO::PARAM_INT);
+$statement->execute();
+
+>

@@ -1,0 +1,14 @@
+add 1 database (whatever name) with 5 table: 'user' & 'case'& 'datelog'
+'datelog' link with last_change_date
+'user'=('userid','username','pw','email')
+'case'=('caseid','Subject','Name_of_Customer','NOC','Channel','DCLO','SO','Case_status','security','created_date','last_change_date','File re
+','Remarks')
+'datelog'= timestamp,'caseid','username',''
+'ClassID_master'=('ClassID','describe')
+'permission'=('classID','userid')	
+caseid,id,username="unique"
+caseid,id = AUTO_INCREMENT + primary key
+timestamp=primary key
+
+PRIMARY KEY (
+ 
